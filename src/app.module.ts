@@ -12,15 +12,14 @@ import { AppService } from './app.service';
       host: 'localhost',
       port: 3306,
       username: 'root',
-      password: 'admin',
-      database: 'notebooks',
+      password: '05042126',
+      database: 'testing',
       entities: [__dirname + '/**/*.entity{.ts,.js}'],
-      synchronize: true, 
+      synchronize: true,
     }),
     NotebooksModule,
   ],
   controllers: [AppController],
   providers: [AppService],
-
 })
 export class AppModule {}
