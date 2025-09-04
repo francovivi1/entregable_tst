@@ -12,7 +12,7 @@ import { AppService } from './app.service';
       host: 'localhost',
       port: 3306,
       username: 'root',
-      password: '05042126',
+      password: '',
       database: 'testing',
       entities: [__dirname + '/**/*.entity{.ts,.js}'],
       synchronize: true,
